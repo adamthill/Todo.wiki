@@ -1,0 +1,1 @@
+Creating a background service using IntentService: http://javatechig.com/android/creating-a-background-service-in-android
