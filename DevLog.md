@@ -1,5 +1,5 @@
 ## 2015-04-13 ##
-Learned about merge conflicts with git.  Now that we have all forked the repo, if we develop in our own branches, it will make rebasing the repo easier.  All new features will be created in a local branch.  Android Studio can create and switch branches under the CVS menu.
+Learned about merge conflicts with git.  Now that we have all forked the repo, if we develop in our own branches, it will make rebasing the repo easier.  All new features will be created in a local branch.  Android Studio can create and switch branches under VCS -> Git -> Branches.
 
 Started (loosely) following [this tutorial](http://www.mysamplecode.com/2012/07/android-listview-checkbox-example.html) to create a replacement for using simple_list_item_1.  The goal is to get a list item preceded by checkbox.
 
