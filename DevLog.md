@@ -1,3 +1,25 @@
+## 2015-07-20 ##
+###Next feature - Persisting Data###
+
+1. Save to file as JSON
+  * UI needs a save button
+  * UI needs a way to add new list items
+2. Read from file
+
+_Filename: ‘TodoLists.js'_
+
+
+###JSON Structure###
+####List object####
+`{ title: ‘list’, items: [item objects] }, …] }`
+####Item object####
+`{ itemText: ‘item1’, isDone: false }`
+
+
+
+
+
+
 ## 2015-04-13 ##
 Learned about merge conflicts with git.  Now that we have all forked the repo, if we develop in our own branches, it will make rebasing the repo easier.  All new features will be created in a local branch.  Android Studio can create and switch branches under VCS -> Git -> Branches.
 
