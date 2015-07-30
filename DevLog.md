@@ -1,3 +1,8 @@
+
+## 2015-07-27 ##
+We wrote a simple JSON object to file in the group session, but we couldn't find it in the Android File Explorer.  After most people left, I read the file and displayed the content as a Toast.  Our file save had worked.  Later, I searched the internet for an answer to why we couldn't see the file.  As it turned out, Android File Explorer does not have root access to the device so it cannot see the files.
+
+
 ## 2015-07-20 ##
 ###Next feature - Persisting Data###
 
