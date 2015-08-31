@@ -1,3 +1,7 @@
+##2015-08-31##
+Following instructions here to add GSON to project:
+http://blog.ajduke.in/2013/07/28/getting-started-with-google-gson/
+
 ## 2015-08-24 ##
 Created DataProvider and List class to facilitate saving/reading files.  Looking into stringifying and parsing JSON.  Potential resource to check out: [Use Gson to work with JSON in your Android apps](http://www.techrepublic.com/blog/software-engineer/use-gson-to-work-with-json-in-your-android-apps/)
 
