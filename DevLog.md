@@ -1,3 +1,25 @@
+
+##2015-09-25##
+Excuse the brain dump, I will try to clean up later.
+
+We have spent the last two or three sessions working with git, trying to get my changes out to the other forks.  
+
+Some time after 8/31, I had committed my updates to my branch on origin (I think) but not master.
+
+We then had the usual problem of synchronizing those changes among the other branches.
+
+Angie and Jamie got a Git book in kindle format.
+
+During the last session, we reviewed the workflows here -> https://www.atlassian.com/git/tutorials/comparing-workflows
+
+And I think decided that Feature Branch may be the way to go.
+
+There is some concern whether our existing origin git repo is "bare", so I made a bare clone (TodoClone) following instructions here -> https://help.github.com/articles/duplicating-a-repository/
+
+It appears that the clone copied over all the branches, but I think we need to remove them as well to follow the Feature Branch work flow.
+
+-Adam
+
 ##2015-08-31##
 Following instructions here to add GSON to project:
 http://blog.ajduke.in/2013/07/28/getting-started-with-google-gson/
