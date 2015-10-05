@@ -1,3 +1,19 @@
+##2015-10-05##
+We forked the TodoClone repo and setup local copies using: 
+https://help.github.com/articles/fork-a-repo/
+
+I made a change to README.md and then everyone else synched using instructions from
+https://help.github.com/articles/syncing-a-fork/
+
+We created local branches, and everything seemed to work.
+
+For next time, everyone will fork the original Todo following the above instructions.
+We will continue working on the original Repo using the Atlassian Forking workflow (see link from last time).
+
+Vim Cheatsheet -> http://www.fprintf.net/vimCheatSheet.html
+
+Git Cheatsheet -> http://www.git-tower.com/blog/git-cheat-sheet/
+
 
 ##2015-09-25##
 Excuse the brain dump, I will try to clean up later.
