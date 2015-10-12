@@ -1,3 +1,19 @@
+##2015-10-12##
+I must have not committed my changes from 8/31 to github.  Also, the project is a mess with hardcoded data.
+
+Today, we made the DataProvider class a singleton (like MockDataProvider is).  We also reimplemented writing from the DataProvider class using Gson to format the data to a string.  We actually advanced a bit by using the data from the fragment (or possibly from the adapter).  However, changing the data on the view is not currently writing updated data.
+
+Goals for next time:
+
+1. Move the read functionality into DataProvider
+2. Write the updated data
+3. Kill MockDataProvider
+
+Future Goals:
+
+1. Add and remove line items - not just hardcoded 3 items!
+
+
 ##2015-10-05##
 We forked the TodoClone repo and setup local copies using: 
 https://help.github.com/articles/fork-a-repo/
