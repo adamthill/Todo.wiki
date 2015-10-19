@@ -1,3 +1,9 @@
+##2015-10-19##
+We accomplished reading the file inside DataProvider, and removed that code from MainActivity.
+We deleted the MockDataProvider.  Wahoo!
+We were not able to save the updated data.  We need to synch the list items inside the fragment with what has changed in the adapter.
+
+
 ##2015-10-12##
 I must have not committed my changes from 8/31 to github.  Also, the project is a mess with hardcoded data.
 
