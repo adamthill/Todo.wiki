@@ -1,3 +1,8 @@
+##2015-11-02##
+We got the checkbox status to save to file by setting tags appropriately.  
+Next time, we need to do something (add another event listener) to get the edit text to save as well.
+
+
 ##2015-10-19##
 We accomplished reading the file inside DataProvider, and removed that code from MainActivity.
 We deleted the MockDataProvider.  Wahoo!
