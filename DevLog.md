@@ -1,3 +1,9 @@
+##2015-01-21##
+Gradle seems to be independent of our project files (the .gradle folder isn't in github).  Not sure how to update gradle inside Android Studio.
+
+
+
+
 ##2015-11-02##
 We got the checkbox status to save to file by setting tags appropriately.  
 Next time, we need to do something (add another event listener) to get the edit text to save as well.
