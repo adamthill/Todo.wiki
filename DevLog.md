@@ -1,6 +1,9 @@
 ##2015-01-21##
 Gradle seems to be independent of our project files (the .gradle folder isn't in github).  Not sure how to update gradle inside Android Studio.
 
+We created a new menu item to populate our sample data.  We started down the path of finding what we would need to keep track of EditText changes.  Signs point to TextWatcher, but this looks overly complicated compared to what we are able to use for checkboxes.  
+
+I think our architecture may be at fault here.  I will be searching for how others who use the ViewHolder handle updates.
 
 
 
