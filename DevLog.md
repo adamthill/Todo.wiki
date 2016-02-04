@@ -1,8 +1,12 @@
-##2015-01-25##
+##2016-02-04##
+
+
+
+##2016-01-25##
 [This](http://alvinalexander.com/source-code/android/android-programming-how-save-edittext-changes-without-save-button-ie-text-change) seems like the best implementation of TextWatcher I've seen (mostly because it doesn't rely on knowing the EditText inputs like the [stackoverflow] (http://stackoverflow.com/questions/11134144/android-edittext-onchange-listener) [questions] (http://stackoverflow.com/questions/5702771/how-to-use-single-textwatcher-for-multiple-edittexts) I saw).
 
 
-##2015-01-21##
+##2016-01-21##
 Gradle seems to be independent of our project files (the .gradle folder isn't in github).  Not sure how to update gradle inside Android Studio.
 
 We created a new menu item to populate our sample data.  We started down the path of finding what we would need to keep track of EditText changes.  Signs point to [TextWatcher](http://developer.android.com/reference/android/text/TextWatcher.html), but this looks overly complicated compared to what we are able to use for checkboxes.
