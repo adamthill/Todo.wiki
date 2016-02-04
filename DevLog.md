@@ -1,5 +1,5 @@
 ##2016-02-04##
-
+Jamie: The middle answer on this one might help (suggested removing and re-adding a text watcher every time the view is recycled): http://stackoverflow.com/questions/19666752/edittext-in-a-list-adapter-how-to-save-the-value
 
 
 ##2016-01-25##
