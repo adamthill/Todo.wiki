@@ -1,3 +1,7 @@
+##2016-03-03##
+Still have not resolved the issue.  Jamie got closer, but the toasts are still coming on the initial view loading.
+
+
 ##2016-02-04##
 Jamie: The middle answer on this one might help (suggested removing and re-adding a text watcher every time the view is recycled): http://stackoverflow.com/questions/19666752/edittext-in-a-list-adapter-how-to-save-the-value
 
