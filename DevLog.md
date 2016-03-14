@@ -1,3 +1,17 @@
+##2016-03-10##
+Still not working...
+
+More links:
+
+http://www.webplusandroid.com/creating-listview-with-edittext-and-textwatcher-in-android/
+http://androidtechnicalblog.blogspot.com/2014/04/quick-trick-of-week-edittext-inside.html
+http://stackoverflow.com/questions/7875179/how-to-put-editable-edittext-within-a-listview
+https://vikaskanani.wordpress.com/2011/07/27/android-focusable-edittext-inside-listview/
+http://stackoverflow.com/questions/8115800/android-handling-many-edittext-fields-in-a-listview
+
+Maybe we give up on this for now - make the list read-only and open another fragment to enter the details
+
+
 ##2016-03-03##
 Still have not resolved the issue.  Jamie got closer, but the toasts are still coming on the initial view loading.
 
